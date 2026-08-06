@@ -10,7 +10,7 @@ If you want to build the latest usteer-ng release for the OpenWrt version you ar
 
 2. **Enable GitHub Actions**  
    - In your fork, go to the **Actions** tab.  
-   - If Actions are not yet enabled, confirm the prompt to activate them.
+   - If Actions are not yet enabled, confirm the activation prompt.
 
 3. **Select the “Publish” workflow**  
    - In the left sidebar, click on **Publish**.  
@@ -18,12 +18,12 @@ If you want to build the latest usteer-ng release for the OpenWrt version you ar
 
 4. **Start a manual workflow run**  
    - Click **Run workflow**.  
-   - A small dialog with input fields will appear.
+   - A dialog with input fields will appear.
 
 5. **Set the OpenWrt version override**  
    - Enter the desired OpenWrt version in the **OpenWrt version override** field, for example:  
      - `24.10-SNAPSHOT`  
-   - Leave all other fields unchanged unless you know you need to modify them.
+   - Leave all other fields unchanged unless you need to modify them.
 
 6. **Trigger the workflow**  
    - Click **Run workflow** again to start the build.  
@@ -34,13 +34,13 @@ If you want to build the latest usteer-ng release for the OpenWrt version you ar
    - Click the run to view logs and status updates.  
    - Wait until the run completes with a green **Success** badge.
 
-8. **Download the generated IPK package**  
-   - On the successful run page, scroll down to the **Artifacts** section.  
-   - Download the artifact containing the built IPK file.
+8. **Download the generated package (IPK or APK)**  
+   - Scroll down to the **Artifacts** section of the successful run.  
+   - Download the artifact containing the built package:  
+     - **IPK** → for OpenWrt builds  
+     - **APK** → for Alpine Linux builds (default when no OpenWrt override is set)
 
-9. **Install the IPK on your OpenWrt device**  
-   - Transfer the IPK to your router (e.g., via `scp`).  
-   - Install it using:  
-     ```sh
-     opkg install /path/to/usteer-ng.ipk
-     ```
+9. **Install the package on your device**  
+   - **For IPK (OpenWrt):**  
+     - Transfer the IPK to your router (e.g., via `scp`).  
+     - Install it using:  
