@@ -22,7 +22,7 @@ All APs should have **802.11k/v/r** enabled .
 
 ---
 
-### When a client moves from a strong 2.4 GHz signal to a weaker 5 GHz signal without roaming or band steering
+### When a client moves from a strong 2.4 GHz signal to a weaker 5 GHz signal without roaming or band steering transition request
 
 #### 1. Enable probe steering
 Probe steering causes usteer‑ng‑managed APs to ignore probe requests, effectively locking the client to its current AP.  
@@ -31,9 +31,8 @@ Roaming only occurs if the target AP has a better rating .
 
 #### 2. Reduce client aggressiveness
 Set the client’s aggressiveness to **1** to avoid ping‑pong behavior between bands .
-
-#### 3. Allow the client to decide when to roam
+This allows the client to decide when to roam .
 Transition requests are treated as suggestions rather than enforced actions .
 
-#### 4. Adjust dynamic band steering interval
+#### 3. Adjust dynamic band steering interval
 If band steering is used, increase the **dynamic band steering interval** to give the client more time before steering is attempted .
