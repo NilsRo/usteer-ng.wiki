@@ -44,3 +44,12 @@ If you want to build the latest usteer-ng release for the OpenWrt version you ar
    - **For IPK (OpenWrt):**  
      - Transfer the IPK to your router (e.g., via `scp`).  
      - Install it using:  
+       ```sh
+       opkg install /path/to/usteer-ng.ipk
+       ```
+   - **For APK (Alpine Linux):**  
+     - Transfer the APK to your Alpine system.  
+     - Install it using:  
+       ```sh
+       apk add --allow-untrusted /path/to/usteer-ng.apk
+       ```
