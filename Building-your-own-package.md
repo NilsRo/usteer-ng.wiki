@@ -6,7 +6,7 @@ Step-by-step: Running the “Publish” GitHub Action
 Fork the repository
 
 1. Go to the NilsRo/usteer-ng repository on GitHub.
-* Click Fork in the top-right corner to create your own copy.
+  1. Click Fork in the top-right corner to create your own copy.
 
 Open the Actions tab
 
