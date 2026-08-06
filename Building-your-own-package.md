@@ -2,62 +2,45 @@ Actually, the latest OpenWrt release and snapshot are built automatically every 
 
 If you want to build the latest usteer-ng release for the OpenWrt version you are currently using, you can simply fork this repository and run the Publish GitHub Action with an OpenWrt version override (for example: 24.10-SNAPSHOT) to create an IPK instead of the default APK.
 
-Step-by-step: Running the “Publish” GitHub Action
-Fork the repository
+### Step-by-step: Running the “Publish” GitHub Action
 
-1. Go to the NilsRo/usteer-ng repository on GitHub.
-  1. Click Fork in the top-right corner to create your own copy.
+1. **Fork the repository**  
+   - Open the `NilsRo/usteer-ng` repository on GitHub.  
+   - Click **Fork** in the top-right corner to create your own copy.
 
-Open the Actions tab
+2. **Enable GitHub Actions**  
+   - In your fork, go to the **Actions** tab.  
+   - If Actions are not yet enabled, confirm the prompt to activate them.
 
-In your fork, click on the Actions tab.
+3. **Select the “Publish” workflow**  
+   - In the left sidebar, click on **Publish**.  
+   - You will see the workflow description and previous runs.
 
-If Actions are not yet enabled, confirm the prompt to enable GitHub Actions for your fork.
+4. **Start a manual workflow run**  
+   - Click **Run workflow**.  
+   - A small dialog with input fields will appear.
 
-Select the “Publish” workflow
+5. **Set the OpenWrt version override**  
+   - Enter the desired OpenWrt version in the **OpenWrt version override** field, for example:  
+     - `24.10-SNAPSHOT`  
+   - Leave all other fields unchanged unless you know you need to modify them.
 
-In the list of workflows on the left, click on Publish.
+6. **Trigger the workflow**  
+   - Click **Run workflow** again to start the build.  
+   - GitHub will queue and execute the job.
 
-You will see the workflow description and past runs (if any).
+7. **Monitor the build progress**  
+   - A new run will appear in the list within a few seconds.  
+   - Click the run to view logs and status updates.  
+   - Wait until the run completes with a green **Success** badge.
 
-Trigger a new workflow run
+8. **Download the generated IPK package**  
+   - On the successful run page, scroll down to the **Artifacts** section.  
+   - Download the artifact containing the built IPK file.
 
-Click the Run workflow button.
-
-A small dialog will open with input fields.
-
-Set the OpenWrt version override
-
-In the OpenWrt version override field, enter the version you want to build for, e.g.:
-
-24.10-SNAPSHOT
-
-Leave other inputs at their defaults unless you know you need to change them.
-
-Start the workflow
-
-Click Run workflow to start the Publish job.
-
-GitHub will queue and then execute the workflow.
-
-Monitor the build
-
-After a few seconds, a new run appears in the list.
-
-Click on the run to see detailed logs and job status.
-
-Wait until the run finishes with a green Success badge.
-
-Download the generated IPK
-
-On the successful run page, scroll down to the Artifacts section.
-
-Download the artifact containing the built IPK package for your specified OpenWrt version.
-
-Install the IPK on your OpenWrt device
-
-Copy the IPK to your router (e.g. via scp).
-
-Install it using opkg install /path/to/usteer-ng.ipk.
-
-You now have a custom-built usteer-ng package tailored to your OpenWrt version.
+9. **Install the IPK on your OpenWrt device**  
+   - Transfer the IPK to your router (e.g., via `scp`).  
+   - Install it using:  
+     ```sh
+     opkg install /path/to/usteer-ng.ipk
+     ```
