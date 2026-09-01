@@ -22,6 +22,7 @@ It must match one of the available Usteer‑NG package platforms.
 
 ### Examples
 DISTRIB_ARCH="mips_24kc" → Use the Usteer‑NG package for **mips_24kc**
+
 DISTRIB_ARCH="aarch64_cortex-a53" → Use the Usteer‑NG package for **aarch64_cortex-a53** → Use the Usteer‑NG package for **arm_cortex-a7_neon-vfpv4**
 
 ### Why this matters
