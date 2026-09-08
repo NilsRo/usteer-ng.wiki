@@ -1,4 +1,6 @@
-## Identify Your Platform Using `/etc/openwrt_release`
+## How to find the correct package and install it to your router
+
+### Identify Your Platform Using `/etc/openwrt_release`
 
 Usteer‑NG packages are built for specific **OpenWrt CPU architectures**  
 (for example: `mips_24kc`, `aarch64_cortex-a53`, `arm_cortex-a7_neon-vfpv4`, `x86_64`).
