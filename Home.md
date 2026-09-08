@@ -34,7 +34,15 @@ If the architecture does not match exactly, the package **cannot be installed**.
 
 Using `/etc/openwrt_release` ensures you always select the correct platform.
 
+### Installation
 
+1. **Download the package (IPK or APK) for the platform identified**  
+   - Scroll down to the **Artifacts** section of the [last successful run](https://github.com/NilsRo/usteer-ng/actions/workflows/build.yml).  
+   - Download the artifact containing the built package
 
-
-
+2. **Install the APK (Alpine Linux) package on your device**  
+   - Transfer the APK to your router (e.g., via `scp`). 
+   - Install it using:  
+     ```sh
+     apk add --allow-untrusted /path/to/usteer-ng.apk
+     ```
