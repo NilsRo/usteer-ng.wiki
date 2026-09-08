@@ -1,6 +1,6 @@
-## How to find the correct package and install it to your router
+# How to find the correct package and install it to your router
 
-### Identify Your Platform Using `/etc/openwrt_release`
+## Identify Your Platform Using `/etc/openwrt_release`
 
 Usteer‑NG packages are built for specific **OpenWrt CPU architectures**  
 (for example: `mips_24kc`, `aarch64_cortex-a53`, `arm_cortex-a7_neon-vfpv4`, `x86_64`).
@@ -36,7 +36,7 @@ If the architecture does not match exactly, the package **cannot be installed**.
 
 Using `/etc/openwrt_release` ensures you always select the correct platform.
 
-### Installation
+## Installation
 
 1. **Download the package (IPK or APK) for the platform identified**  
    - Scroll down to the **Artifacts** section of the [last successful run](https://github.com/NilsRo/usteer-ng/actions/workflows/build.yml).  
